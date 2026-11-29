@@ -39,6 +39,7 @@ void GamePlayScene::Initialize() {
 	modelManager_->CreatePrimitive("shotEffect", "Plane", "circle2.png");
 	modelManager_->LoadModel("skydomeSpace.obj");
 	modelManager_->LoadModel("rockyTrale.obj");
+	modelManager_->LoadModel("AnimatedCube.gltf");
 
 	// 3Dオブジェクト基盤部分のインスタンス取得
 	object3dCommon_ = Object3dCommon::GetInstance();

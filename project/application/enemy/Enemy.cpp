@@ -13,7 +13,7 @@ void Enemy::Initialize(Gun* gun, Camera* camera, Vector3 position) {
 	object3d_->Initialize();
 	object3d_->SetScale({ width_, height_, depth_ });
 	object3d_->SetTranslate(position);
-	object3d_->SetModel("uvCube.obj");
+	object3d_->SetModel("AnimatedCube.gltf");
 	position_ = position;
 
 	gun_ = gun;
